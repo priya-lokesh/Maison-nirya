@@ -1,0 +1,8 @@
+{
+  "name": "Chennai shoppers",
+  "description": "From iconic sarees and effortless kaftans to elevated kurta sets and everything in between. ⁠",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
